@@ -17,4 +17,4 @@ FONCTIONNEMENT
 - Ne pas effacer les données du site dans Chrome, sinon la bibliothèque locale peut être supprimée. Faire des sauvegardes régulières du navigateur/appareil.
 
 CONTENU À PUBLIER
-index.html, manifest.webmanifest, sw.js et le dossier icons/ doivent rester ensemble à la racine du site.
+index.html, manifest.webmanifest, sw.js et les fichiers icon-192.png, icon-512.png et icon-maskable-512.png doivent rester ensemble à la racine du site.
