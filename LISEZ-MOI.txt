@@ -1,0 +1,20 @@
+À FAIRE — bibliothèque de loisirs (version installable)
+
+IMPORTANT : pour installer cette application comme une vraie application sur Android, il faut l'ouvrir depuis une adresse HTTPS. Un fichier HTML ouvert directement depuis Téléchargements fonctionne comme une page locale, mais Android/Chrome ne peut pas activer correctement le mode application hors ligne (service worker) depuis file://.
+
+INSTALLATION CONSEILLÉE SUR PIXEL / ANDROID
+1. Publier le contenu de ce dossier sur un hébergement HTTPS. La méthode gratuite la plus simple est GitHub Pages : créer un dépôt GitHub, envoyer TOUS les fichiers et dossiers de cette archive à la racine, puis activer Settings > Pages > Deploy from a branch > main > /(root).
+2. Ouvrir l'adresse HTTPS du site dans Google Chrome sur le Pixel 8.
+3. Attendre le chargement complet une première fois avec Internet.
+4. Dans le menu ⋮ de Chrome, choisir « Installer l'application » ou « Ajouter à l'écran d'accueil ». Selon la version de Chrome, le bouton « Installer » peut aussi apparaître dans l'application.
+5. Lancer ensuite l'icône « À faire » depuis l'écran d'accueil. Après le premier chargement, l'interface reste disponible hors connexion.
+
+FONCTIONNEMENT
+- Les activités, catégories et images ajoutées sont conservées dans IndexedDB sur l'appareil.
+- Les images personnelles sont redimensionnées avant sauvegarde pour limiter l'espace utilisé.
+- Les images recherchées sur Wikimedia Commons sont copiées localement lorsque le serveur autorise leur téléchargement ; sinon, elles restent liées à Internet.
+- La recherche d'images nécessite une connexion.
+- Ne pas effacer les données du site dans Chrome, sinon la bibliothèque locale peut être supprimée. Faire des sauvegardes régulières du navigateur/appareil.
+
+CONTENU À PUBLIER
+index.html, manifest.webmanifest, sw.js et le dossier icons/ doivent rester ensemble à la racine du site.
